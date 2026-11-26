@@ -159,7 +159,7 @@ ALTER SYSTEM SET dg_broker_start=TRUE SCOPE=BOTH SID='*';
 ALTER SYSTEM SET dg_broker_start=TRUE SCOPE=BOTH;
 
 
-After INFRADB Restart>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+After Server Restart On INFRADB DB>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
 export ORACLE_SID=INFRADB
 export ORACLE_HOME=/oracle/app/oracle/database/19.3.0/dbhome_1
 export PATH=$ORACLE_HOME/bin:$PATH
