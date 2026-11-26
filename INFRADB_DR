@@ -158,3 +158,11 @@ ALTER SYSTEM SET dg_broker_start=TRUE SCOPE=BOTH SID='*';
 -- On INFRADB_DR:
 ALTER SYSTEM SET dg_broker_start=TRUE SCOPE=BOTH;
 
+
+After INFRADB Restart>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+export ORACLE_SID=INFRADB
+export ORACLE_HOME=/oracle/app/oracle/database/19.3.0/dbhome_1
+export PATH=$ORACLE_HOME/bin:$PATH
+sqlplus / as sysdba
+STARTUP MOUNT;
+
