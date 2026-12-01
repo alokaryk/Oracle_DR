@@ -165,4 +165,5 @@ export ORACLE_HOME=/oracle/app/oracle/database/19.3.0/dbhome_1
 export PATH=$ORACLE_HOME/bin:$PATH
 sqlplus / as sysdba
 STARTUP MOUNT;
+ALTER DATABASE RECOVER MANAGED STANDBY DATABASE DISCONNECT FROM SESSION;
 
